@@ -1,0 +1,16 @@
+{
+  "name": "memory-alert",
+  "version": "1.0.0",
+  "description": "Alerts you in Claude Code terminal when system memory usage exceeds a configurable threshold",
+  "author": {
+    "name": "Shankar Tiwari",
+    "url": "https://github.com/tiwari91"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tiwari91/claude-memory-alert.git"
+  },
+  "license": "MIT",
+  "keywords": ["memory", "monitoring", "alert", "system", "macos", "linux"],
+  "hooks": "./hooks/hooks.json"
+}
